@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vertanime — Favorites</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/a2e0e6ad1a.js" crossorigin="anonymous"></script>
+  <meta name="description" content="Daftar anime favorit kamu di Vertanime.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="icon" href="Desain tanpa judul.png">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">
+    <img src="https://i.pinimg.com/736x/de/5d/3d/de5d3d0d63be4b6f1c292a4a1737d977.jpg" alt="Vertanime Logo" class="logo-img">
+    Vertanime
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="genre.html">Genre</a></li>
+    <li><a href="about.html">About</a></li>
+    <li>
+      <a href="favorites.html" class="nav-fav" title="Favorites">
+        <i class="fa fa-heart"></i>
+        <span class="count" id="fav-count">0</span>
+      </a>
+    </li>
+    <li><a href="login.html" class="logout-btn">Logout</a></li>
+  </ul>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="hero-overlay">
+    <h1>Favorite</h1>
+    <p>Kumpulan anime yang kamu tandai dari Vertanime.</p>
+  </div>
+</section>
+
+<main class="anime-container">
+  <section class="category">
+    <h2>📌 Daftar Favorit</h2>
+    <div id="favorites-list" class="anime-row"></div>
+  </section>
+</main>
+
+<!-- SCRIPT -->
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const favContainer = document.getElementById("favorites-list");
+  const favCount = document.getElementById("fav-count");
+
+  // Ambil data favorite dari localStorage
+  let favorites = JSON.parse(localStorage.getItem("favorites")) || [];
+  favCount.textContent = favorites.length;
+
+  // Kalau kosong
+  if (favorites.length === 0) {
+    favContainer.innerHTML = "<p style='text-align:center; color:#ccc;'>Belum ada anime favorit 😢</p>";
+    return;
+  }
+
+  // Tampilkan semua anime favorit
+  favorites.forEach(anime => {
+    const card = document.createElement("div");
+    card.classList.add("anime-card");
+
+    card.innerHTML = `
+      <a href="${anime.link}" target="_blank">
+        <img src="${anime.image}" alt="${anime.title}">
+      </a>
+      <p class="anime-title">${anime.title}</p>
+      <button class="remove-fav" data-title="${anime.title}">Hapus</button>
+    `;
+
+    favContainer.appendChild(card);
+  });
+
+  // Hapus dari favorit
+  document.querySelectorAll(".remove-fav").forEach(btn => {
+    btn.addEventListener("click", (e) => {
+      const title = e.target.dataset.title;
+      favorites = favorites.filter(a => a.title !== title);
+      localStorage.setItem("favorites", JSON.stringify(favorites));
+      location.reload();
+    });
+  });
+});
+</script>
+<script src="favorite.js"></script>
+
+</body>
+<footer>
+  <p>Made with ❤️ by Ardii | All images belong to their respective owners.</p>
+</footer>
+</html>

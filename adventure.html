@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adventure Anime | Vertanime</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="icon" href="Desain tanpa judul.png">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">
+    <img src="https://i.pinimg.com/736x/de/5d/3d/de5d3d0d63be4b6f1c292a4a1737d977.jpg" alt="Vertanime Logo" class="logo-img">
+    Vertanime
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="genre.html">Genre</a></li>
+    <li><a href="about.html">About</a></li>
+    <li>
+  <a href="favorites.html" class="nav-fav" title="Favorites">
+    <i class="fa-solid fa-heart"></i>
+    <span class="count" id="fav-count">0</span>
+  </a>
+</li>
+    <li><a href="login.html" class="logout-btn">Logout</a></li>
+  </ul>
+</nav>
+
+  <!-- HERO -->
+  <section class="hero genre-hero">
+    <div class="hero-overlay">
+      <h1>Adventure Anime</h1>
+      <p>Temukan Kisah Petualangan Epik Dari Dunia Anime!</p>
+    </div>
+  </section>
+
+  <!-- ACTION ANIME LIST -->
+  <main class="anime-container">
+    <section class="category">
+      <h2>Top 15 Adventure Anime</h2>
+      <div class="anime-row">
+        <div class="anime-card"><a href="https://myanimelist.net/anime/38691/Dr_Stone" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1613/102576.jpg" alt="Dr. Stone"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Made+in+Abyss" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/6/86733.jpg" alt="Made in Abyss"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/52991/Sousou_no_Frieren" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1015/138006.jpg" alt="Frieren"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/37430/Tensei_shitara_Slime_Datta_Ken" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1069/123309.jpg" alt="Tensura"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/39535/Mushoku_Tensei__Isekai_Ittara_Honki_Dasu" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1530/117776.jpg" alt="Mushoku Tensei"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/40834/Ousama_Ranking/pics" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1347/117616.jpg" alt="Ousama Ranking"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/50594/Suzume_no_Tojimari" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1598/128450.jpg" alt="Suzume no Tojimari"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/21/One_Piece" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1244/138851.jpg" alt="One Piece"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1337/99013.jpg" alt="Hunter x Hunter"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/54112/Zom_100__Zombie_ni_Naru_made_ni_Shitai_100_no_Koto" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1384/136408.jpg" alt="Zom 100"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/6702/Fairy_Tail" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/5/18179.jpg" alt="Fairy Tail"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/52347/Shangri-La_Frontier__Kusoge_Hunter_Kamige_ni_Idoman_to_su" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1500/139931.jpg" alt="Shangri La Frontier"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/28121/Dungeon_ni_Deai_wo_Motomeru_no_wa_Machigatteiru_Darou_ka" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1172/148981.jpg" alt="DanMachi"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/37521/Vinland_Saga" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1500/103005.jpg" alt="Vindlan Saga"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/40221/Kami_no_Tou" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1702/106229.jpg" alt="Tower of God"></a></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SCRIPT TAMBAH NAMA OTOMATIS -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      document.querySelectorAll(".anime-card").forEach(card => {
+        const img = card.querySelector("img");
+        if (img && img.alt) {
+          const caption = document.createElement("p");
+          caption.className = "anime-title";
+          caption.textContent = img.alt;
+          card.appendChild(caption);
+        }
+      });
+    });
+  </script>
+<script src="favorite.js"></script>
+
+</body>
+
+<footer>
+  <p>Made with ❤️ by Ardii | All images belong to their respective owners.</p>
+</footer>
+</html>

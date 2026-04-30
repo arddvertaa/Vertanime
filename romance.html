@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Romance Anime | Vertanime</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="icon" href="Desain tanpa judul.png">
+</head>
+<body>
+  
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">
+    <img src="https://i.pinimg.com/736x/de/5d/3d/de5d3d0d63be4b6f1c292a4a1737d977.jpg" alt="Vertanime Logo" class="logo-img">
+    Vertanime
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="genre.html">Genre</a></li>
+    <li><a href="about.html">About</a></li>
+    <li>
+  <a href="favorites.html" class="nav-fav" title="Favorites">
+    <i class="fa-solid fa-heart"></i>
+    <span class="count" id="fav-count">0</span>
+  </a>
+</li>
+    <li><a href="login.html" class="logout-btn">Logout</a></li>
+  </ul>
+</nav>
+
+  <!-- HERO -->
+  <section class="hero genre-hero">
+    <div class="hero-overlay">
+      <h1>Romance Anime</h1>
+      <p>Romance that hits different — calm, deep, and unforgettable.</p>
+    </div>
+  </section>
+
+  <!-- ACTION ANIME LIST -->
+  <section class="category" id="romance">
+    <h2>Romance</h2>
+    <div class="anime-row">
+      <div class="anime-card"><a href="https://myanimelist.net/anime/32281/Kimi_no_Na_wa" target="_blank"><img src="https://i.pinimg.com/1200x/5f/aa/d4/5faad42ad125141220829e9111dcef6a.jpg" alt="Kimi no Na wa"></a></div>
+      <div class="anime-card"><a href="https://myanimelist.net/anime/28851/Koe_no_Katachi" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1122/96435.jpg" alt="Koe no Katachi"></a></div>
+      <div class="anime-card"><a href="https://myanimelist.net/anime/33352/Violet_Evergarden" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1035/145305.jpg" alt="Violet Evergarden"></a></div>
+      <div class="anime-card"><a href="https://myanimelist.net/anime/37999/Kaguya-sama_wa_Kokurasetai__Tensai-tachi_no_Renai_Zunousen" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1295/106551.jpg" alt="Kaguya-sama"></a></div>
+      <div class="anime-card"><a href="https://myanimelist.net/anime/42897/Horimiya" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1695/111486.jpg" alt="Horimiya"></a></div>
+      <div class="anime-card"><a href="https://myanimelist.net/anime/14813/Yahari_Ore_no_Seishun_Love_Comedy_wa_Machigatteiru" target="_blank"><img src="https://cdn.myanimelist.net/images/manga/1/122461.jpg" alt="Oregairu"></a></div>
+      <div class="anime-card"><a href="https://myanimelist.net/anime/30015/ReLIFE" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/3/82149.jpg" alt="ReLife"></a></div>
+      <div class="anime-card"><a href="https://myanimelist.net/anime/34822/Tsuki_ga_Kirei" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/2/85592.jpg" alt="Tsuki ga Kirei"></a></div>
+      <div class="anime-card"><a href="https://myanimelist.net/anime/52034/Natsu_e_no_Tunnel_Sayonara_no_Deguchi" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1924/123297.jpg" alt="The Tunnel to Summer, the Exit of Goodbye"></a></div>
+      <div class="anime-card"><a href="https://myanimelist.net/anime/40540/Nakitai_Watashi_wa_Neko_wo_Kaburu" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1045/106389.jpg" alt="A Whisker Away"></a></div>
+      <div class="anime-card"><a href="https://myanimelist.net/anime/41389/Tonikaku_Kawaii" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1613/108722.jpg" alt="Tonikaku Kawaii"></a></div>
+      <div class="anime-card"><a href="https://myanimelist.net/anime/36098/Kimi_no_Suizou_wo_Tabetai" target="_blank"><img src="https://cdn.myanimelist.net/images/manga/2/191611.jpg" alt="Kimi no Suizou wo Tabetai"></a></div>
+      <div class="anime-card"><a href="https://myanimelist.net/anime/16662/Kaze_Tachinu" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/8/52353.jpg" alt="Kaze Tachinu"></a></div>
+      <div class="anime-card"><a href="https://myanimelist.net/anime/10408/Hotarubi_no_Mori_e" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1599/112267.jpg" alt="Hotarubi no Mori e"></a></div>
+      <div class="anime-card"><a href="https://myanimelist.net/anime/37450/Seishun_Buta_Yarou_wa_Bunny_Girl_Senpai_no_Yume_wo_Minai" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1301/93586.jpg" alt="Seishun Buta Yarou"></a></div>
+
+    </div>
+  </section>
+  </main>
+
+  <!-- SCRIPT TAMBAH NAMA OTOMATIS -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      document.querySelectorAll(".anime-card").forEach(card => {
+        const img = card.querySelector("img");
+        if (img && img.alt) {
+          const caption = document.createElement("p");
+          caption.className = "anime-title";
+          caption.textContent = img.alt;
+          card.appendChild(caption);
+        }
+      });
+    });
+  </script>
+<script src="favorite.js"></script>
+
+</body>
+
+<footer>
+  <p>Made with ❤️ by Ardii | All images belong to their respective owners.</p>
+</footer>
+</html>

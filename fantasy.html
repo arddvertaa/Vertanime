@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fantasy Anime | Vertanime</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="icon" href="Desain tanpa judul.png">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">
+    <img src="https://i.pinimg.com/736x/de/5d/3d/de5d3d0d63be4b6f1c292a4a1737d977.jpg" alt="Vertanime Logo" class="logo-img">
+    Vertanime
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="genre.html">Genre</a></li>
+    <li><a href="about.html">About</a></li>
+    <li>
+  <a href="favorites.html" class="nav-fav" title="Favorites">
+    <i class="fa-solid fa-heart"></i>
+    <span class="count" id="fav-count">0</span>
+  </a>
+</li>
+    <li><a href="login.html" class="logout-btn">Logout</a></li>
+  </ul>
+</nav>
+
+  <!-- HERO -->
+  <section class="hero genre-hero">
+    <div class="hero-overlay">
+      <h1>Fantasy Anime</h1>
+      <p>Jelajahi dunia sihir, petualangan epik, dan dunia lain penuh keajaiban!</p>
+    </div>
+  </section>
+
+  <!-- FANTASY ANIME LIST -->
+  <main class="anime-container">
+    <section class="category">
+      <h2>Top Fantasy Anime</h2>
+      <div class="anime-row">
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Re%3AZero" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1522/128039.jpg" alt="Re:Zero"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=That+Time+I+Got+Reincarnated+as+a+Slime" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1530/117776.jpg" alt="That Time I Got Reincarnated as a Slime"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Overlord" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1945/136600.jpg" alt="Overlord"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=No+Game+No+Life" target="_blank"><img src="https://i.pinimg.com/736x/36/39/f9/3639f99e1565b8c3ae434434e0a1e45b.jpg" alt="No Game No Life"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/199/Sen_to_Chihiro_no_Kamikakushi" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/6/79597.jpg" alt="Spirited Away"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/431/Howl_no_Ugoku_Shiro" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1470/138723.jpg" alt="Howl's Moving Castle"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/10087/Fate_Zero" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1887/117644.jpg" alt="Fate/Zero"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/48413/Kage_no_Jitsuryokusha_ni_Naritakute" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1091/128729.jpg" alt="Kage no Jitsuryokusha ni Naritakute!"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/38826/Tenki_no_Ko" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1880/101146.jpg" alt="Tenki no Ko (Weathering With You)"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/31859/Hai_to_Gensou_no_Grimgar" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/13/77976.jpg" alt="Hai to Gensou no Grimgar"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/48417/Tsuki_ga_Michibiku_Isekai_Douchuu" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1950/116474.jpg" alt="Tsuki ga Michibiku Isekai Douchuu"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/52299/Ore_dake_Level_Up_na_Ken" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1801/142390.jpg" alt="Solo Leveling"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/56663/Dan_Da_Dan" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1584/143719.jpg" alt="DanDaDan"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/58990/Gachiakuta" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1682/150432.jpg" alt="Gachiakuta"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/37520/Dororo" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1879/100467.jpg" alt="Dororo"></a></div>
+    </section>
+    </section>
+  </main>
+
+  <!-- SCRIPT TAMBAH NAMA OTOMATIS -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      document.querySelectorAll(".anime-card").forEach(card => {
+        const img = card.querySelector("img");
+        if (img && img.alt) {
+          const caption = document.createElement("p");
+          caption.className = "anime-title";
+          caption.textContent = img.alt;
+          card.appendChild(caption);
+        }
+      });
+    });
+  </script>
+<script src="favorite.js"></script>
+
+</body>
+
+<footer>
+  <p>Made with ❤️ by Ardii | All images belong to their respective owners.</p>
+</footer>
+</html>

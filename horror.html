@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Horror Anime | Vertanime</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="icon" href="Desain tanpa judul.png">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">
+    <img src="https://i.pinimg.com/736x/de/5d/3d/de5d3d0d63be4b6f1c292a4a1737d977.jpg" alt="Vertanime Logo" class="logo-img">
+    Vertanime
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="genre.html">Genre</a></li>
+    <li><a href="about.html">About</a></li>
+    <li>
+  <a href="favorites.html" class="nav-fav" title="Favorites">
+    <i class="fa-solid fa-heart"></i>
+    <span class="count" id="fav-count">0</span>
+  </a>
+</li>
+    <li><a href="login.html" class="logout-btn">Logout</a></li>
+  </ul>
+</nav>
+
+  <!-- HERO -->
+  <section class="hero genre-hero">
+    <div class="hero-overlay">
+      <h1>Horror Anime</h1>
+      <p>Rasakan ketegangan dan ketakutan dari dunia anime penuh kegelapan!</p>
+    </div>
+  </section>
+
+  <!-- ACTION ANIME LIST -->
+  <main class="anime-container">
+    <section class="category">
+      <h2>Top Horror Anime</h2>
+      <div class="anime-row">
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Another" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/4/75509.jpg" alt="Another"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Higurashi+no+Naku+Koro+ni" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/12/19634.jpg" alt="Higurashi no Naku Koro ni"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Tokyo+Ghoul" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1498/134443.jpg" alt="Tokyo Ghoul"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Parasyte" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/3/73178.jpg" alt="Parasyte: The Maxim"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/48483/Mieruko-chan" target="_blank"><img src="https://cdn.myanimelist.net/images/manga/3/217799.jpg" alt="Mieruko-chan"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/10490/Blood-C" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1691/140716.jpg" alt="Blood-C"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/16592/Danganronpa__Kibou_no_Gakuen_to_Zetsubou_no_Koukousei_The_Animation" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/4/51463.jpg" alt="Danganronpa"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/777/Hellsing_Ultimate" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1012/143965.jpg" alt="Hellsing Ultimate"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/5941/Umineko_no_Naku_Koro_ni" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/10/17709.jpg" alt="Umineko no Naku Koro ni"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/35994/Satsuriku_no_Tenshi" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1862/95624.jpg" alt="Angel of Death (Satsuriku no Tenshi)"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/199/Perfect_Blue" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1254/134212.jpg" alt="Perfect Blue"></a></div>
+      </div>
+    </section>
+    </section>
+  </main>
+
+  <!-- SCRIPT TAMBAH NAMA OTOMATIS -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      document.querySelectorAll(".anime-card").forEach(card => {
+        const img = card.querySelector("img");
+        if (img && img.alt) {
+          const caption = document.createElement("p");
+          caption.className = "anime-title";
+          caption.textContent = img.alt;
+          card.appendChild(caption);
+        }
+      });
+    });
+  </script>
+<script src="favorite.js"></script>
+
+</body>
+
+<footer>
+  <p>Made with ❤️ by Ardii | All images belong to their respective owners.</p>
+</footer>
+</html>

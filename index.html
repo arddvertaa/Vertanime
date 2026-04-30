@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vertanime — Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta name="description" content="Vertanime — koleksi anime populer per genre (Action, Adventure, Comedy, Fantasy, Horror, Mystery, Romance, Supernatural)." />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="icon" href="Desain tanpa judul.png">
+</head>
+<body>
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">
+    <img src="https://i.pinimg.com/736x/de/5d/3d/de5d3d0d63be4b6f1c292a4a1737d977.jpg" alt="Vertanime Logo" class="logo-img">
+    Vertanime
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="genre.html">Genre</a></li>
+    <li><a href="about.html">About</a></li>
+    <li>
+  <a href="favorites.html" class="nav-fav" title="Favorites">
+    <i class="fa-solid fa-heart"></i>
+    <span class="count" id="fav-count">0</span>
+  </a>
+</li>
+    <li><a href="login.html" class="logout-btn">Logout</a></li>
+  </ul>
+</nav>
+
+
+
+  <!-- HERO -->
+<section class="hero">
+  <div class="hero-overlay">
+    <h1>Welcome to Vertanime!</h1>
+    <p>Explore anime by genre — click a cover to view details on MyAnimeList.</p>
+  </div>
+</section>
+
+<!-- 🔍 LIVE SEARCH PREMIUM -->
+<div class="search-center">
+  <form id="search-form">
+    <input 
+      type="text" 
+      id="search-input" 
+      placeholder="Search anime titles..." 
+      autocomplete="off"
+    >
+  </form>
+</div>
+<main class="anime-container">
+
+  <!-- 🔥 POPULAR ANIME -->
+  <section class="category">
+    <h2>🔥 Popular Anime</h2>
+    <div class="anime-row" id="popularRow"></div>
+  </section>
+
+  <!-- 🎲 RANDOM ANIME -->
+  <section class="category random-section">
+    <div class="recommended-header">
+      <h2>🎲 Random Anime</h2>
+      <button id="refreshRandomBtn" aria-label="Refresh Random Anime">
+        <i class="fa-solid fa-rotate"></i>
+      </button>
+    </div>
+    <div class="anime-row" id="randomRow"></div>
+  </section>
+
+</main>
+
+  <!-- SEARCH RESULTS -->
+  <section class="category" id="search-results" style="display: none;">
+    <h2>Search Results</h2>
+    <div class="anime-row"></div>
+  </section>
+
+
+    <!-- ACTION -->
+    <section class="category" id="action">
+      <h2>Action</h2>
+      <div class="anime-row">
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Attack+on+Titan" target="_blank"><img src="https://i.pinimg.com/736x/67/b6/90/67b690140f09b858dd942c7a35e434e2.jpg" alt="Attack on Titan"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Demon+Slayer" target="_blank"><img src="https://i.pinimg.com/736x/39/9b/83/399b83aa72375e3e8aad65b57656f646.jpg" alt="Demon Slayer"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Jujutsu+Kaisen" target="_blank"><img src="https://i.pinimg.com/736x/49/8a/e6/498ae6d50e982ce113b27cc93c90e846.jpg" alt="Jujutsu Kaisen"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=One+Punch+Man" target="_blank"><img src="https://i.pinimg.com/736x/95/27/e8/9527e8de69096d82420b1dfbd6e79921.jpg" alt="One Punch Man"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/22297/Fate_stay_night__Unlimited_Blade_Works" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/12/67333.jpg" alt="Fate/stay night: Unlimited Blade Works"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Fullmetal+Alchemist+Brotherhood" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/2/88336.jpg" alt="Black Clover"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/1575/Code_Geass__Hangyaku_no_Lelouch" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1032/135088.jpg" alt="Code Geass"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Mob+Psycho+100" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/8/80356.jpg" alt="Mob Psycho 100"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Chainsaw+Man" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1806/126216.jpg" alt="Chainsaw Man"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Hunter+x+Hunter" target="_blank"><img src="https://i.pinimg.com/736x/21/46/f8/2146f8f2fd8c917e00561e5ce1ce235c.jpg" alt="Hunter x Hunter"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Naruto" target="_blank"><img src="https://i.pinimg.com/736x/23/47/13/23471386b3e0007b62b945434bf34f64.jpg" alt="Naruto"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=One+Piece" target="_blank"><img src="https://i.pinimg.com/736x/11/9a/ad/119aad3c7d98b9bf795ee7b2eb753791.jpg" alt="One Piece"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Gintama" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/10/73274.jpg" alt="Gintama"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Bleach" target="_blank"><img src="https://i.pinimg.com/1200x/0f/ef/d4/0fefd4037ba098b63d10bd7ad88a5447.jpg" alt="Bleach"></a></div>
+      </div>
+    </section>
+
+    <!-- ADVENTURE -->
+    <section class="category" id="adventure">
+      <h2>Adventure</h2>
+      <div class="anime-row">
+        <div class="anime-card"><a href="https://myanimelist.net/anime/38691/Dr_Stone" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1613/102576.jpg" alt="Dr. Stone"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Made+in+Abyss" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/6/86733.jpg" alt="Made in Abyss"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/52991/Sousou_no_Frieren" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1015/138006.jpg" alt="Frieren"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/37430/Tensei_shitara_Slime_Datta_Ken" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1069/123309.jpg" alt="Tensura"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/39535/Mushoku_Tensei__Isekai_Ittara_Honki_Dasu" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1530/117776.jpg" alt="Mushoku Tensei"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/40834/Ousama_Ranking/pics" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1347/117616.jpg" alt="Ousama Ranking"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/50594/Suzume_no_Tojimari" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1598/128450.jpg" alt="Suzume no Tojimari"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/21/One_Piece" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1244/138851.jpg" alt="One Piece"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1337/99013.jpg" alt="Hunter x Hunter"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/54112/Zom_100__Zombie_ni_Naru_made_ni_Shitai_100_no_Koto" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1384/136408.jpg" alt="Zom 100"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/6702/Fairy_Tail" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/5/18179.jpg" alt="Fairy Tail"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/52347/Shangri-La_Frontier__Kusoge_Hunter_Kamige_ni_Idoman_to_su" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1500/139931.jpg" alt="Shangri La Frontier"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/28121/Dungeon_ni_Deai_wo_Motomeru_no_wa_Machigatteiru_Darou_ka" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1172/148981.jpg" alt="DanMachi"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/37521/Vinland_Saga" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1500/103005.jpg" alt="Vindlan Saga"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/40221/Kami_no_Tou" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1702/106229.jpg" alt="Tower of God"></a></div>
+      </div>
+    </section>
+
+    <!-- COMEDY -->
+    <section class="category" id="comedy">
+      <h2>Comedy</h2>
+      <div class="anime-row">
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Kaguya-sama" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1295/106551.jpg" alt="Kaguya-sama"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Nichijou" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/3/75617.jpg" alt="Nichijou"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/24833/Ansatsu_Kyoushitsu" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/5/75639.jpg" alt="Ansatsu Kyoushiysu"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=The+Devil+is+a+Part-Timer" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/3/50177.jpg" alt="The Devil is a Part-Timer"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Grand+Blue" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1302/94882.jpg" alt="Grand Blue"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/9969/Gintama" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/4/50361.jpg" alt="Gintama"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/42897/Horimiya" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1695/111486.jpg" alt="Horimiya"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/47917/Bocchi_the_Rock" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1448/127956.jpg" alt="Bocchi The Rock!"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/50265/Spy_x_Family?q=spy&cat=anime" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1441/122795.jpg" alt="Spy x Family"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/30831/Kono_Subarashii_Sekai_ni_Shukufuku_wo?q=konosu&cat=anime" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1895/142748.jpg" alt="Konosuba"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/20583/Haikyuu?q=haik&cat=anime" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/7/76014.jpg" alt="Haikyuu!"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/22789/Barakamon" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1426/111248.jpg" alt="Barakamon"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/32648/Handa-kun" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/4/80752.jpg" alt="Handa-Kun"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/33255/Saiki_Kusuo_no_%CE%A8-nan?q=saiki&cat=anime" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1973/142750.jpg" alt="Saiki K"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/36296/Hinamatsuri?q=hinamatsu&cat=anime" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1580/93526.jpg" alt="Hinamatsuri"></a></div>
+      </div>
+    </section>
+
+    <!-- FANTASY -->
+    <section class="category" id="fantasy">
+      <h2>Fantasy</h2>
+      <div class="anime-row">
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Re%3AZero" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1522/128039.jpg" alt="Re:Zero"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=That+Time+I+Got+Reincarnated+as+a+Slime" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1530/117776.jpg" alt="That Time I Got Reincarnated as a Slime"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Overlord" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1945/136600.jpg" alt="Overlord"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=No+Game+No+Life" target="_blank"><img src="https://i.pinimg.com/736x/36/39/f9/3639f99e1565b8c3ae434434e0a1e45b.jpg" alt="No Game No Life"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/199/Sen_to_Chihiro_no_Kamikakushi" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/6/79597.jpg" alt="Spirited Away"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/431/Howl_no_Ugoku_Shiro" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1470/138723.jpg" alt="Howl's Moving Castle"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/10087/Fate_Zero" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1887/117644.jpg" alt="Fate/Zero"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/48413/Kage_no_Jitsuryokusha_ni_Naritakute" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1091/128729.jpg" alt="Kage no Jitsuryokusha ni Naritakute!"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/38826/Tenki_no_Ko" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1880/101146.jpg" alt="Tenki no Ko (Weathering With You)"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/31859/Hai_to_Gensou_no_Grimgar" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/13/77976.jpg" alt="Hai to Gensou no Grimgar"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/48417/Tsuki_ga_Michibiku_Isekai_Douchuu" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1950/116474.jpg" alt="Tsuki ga Michibiku Isekai Douchuu"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/52299/Ore_dake_Level_Up_na_Ken" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1801/142390.jpg" alt="Solo Leveling"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/56663/Dan_Da_Dan" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1584/143719.jpg" alt="DanDaDan"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/58990/Gachiakuta" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1682/150432.jpg" alt="Gachiakuta"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/37520/Dororo" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1879/100467.jpg" alt="Dororo"></a></div>
+    </section>
+
+    <!-- HORROR -->
+    <section class="category" id="horror">
+      <h2>Horror</h2>
+      <div class="anime-row">
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Another" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/4/75509.jpg" alt="Another"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Higurashi+no+Naku+Koro+ni" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/12/19634.jpg" alt="Higurashi no Naku Koro ni"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Tokyo+Ghoul" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1498/134443.jpg" alt="Tokyo Ghoul"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Parasyte" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/3/73178.jpg" alt="Parasyte: The Maxim"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/48483/Mieruko-chan" target="_blank"><img src="https://cdn.myanimelist.net/images/manga/3/217799.jpg" alt="Mieruko-chan"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/10490/Blood-C" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1691/140716.jpg" alt="Blood-C"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/16592/Danganronpa__Kibou_no_Gakuen_to_Zetsubou_no_Koukousei_The_Animation" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/4/51463.jpg" alt="Danganronpa"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/777/Hellsing_Ultimate" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1012/143965.jpg" alt="Hellsing Ultimate"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/5941/Umineko_no_Naku_Koro_ni" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/10/17709.jpg" alt="Umineko no Naku Koro ni"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/35994/Satsuriku_no_Tenshi" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1862/95624.jpg" alt="Angel of Death (Satsuriku no Tenshi)"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/199/Perfect_Blue" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1254/134212.jpg" alt="Perfect Blue"></a></div>
+      </div>
+    </section>
+
+    <!-- MYSTERY -->
+    <section class="category" id="mystery">
+      <h2>Mystery</h2>
+      <div class="anime-row">
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=ERASED" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/10/77957.jpg" alt="ERASED"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Another" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/4/75509.jpg" alt="Another"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/1535/Death_Note" target="_blank"><img src="https://i.pinimg.com/736x/fd/21/0f/fd210f0364325019c8fa6e3e6df654a2.jpg" alt="Death Note"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Psycho-Pass" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1314/142015.webp" alt="Psycho-Pass"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Monster" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/10/18793.jpg" alt="Monster"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/54492/Kusuriya_no_Hitorigoto" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1708/138033.jpg" alt="Kusuriya no Hitorigoto"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/14075/Zetsuen_no_Tempest" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/7/42453.jpg" alt="Zetsuen no Tempest"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/23755/Rokka_no_Yuusha" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/9/74374.jpg" alt="Rokka no Yuusha"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/235/Detective_Conan" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/7/75199.webp" alt="Detective Conan"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/50260/Tomodachi_Game" target="_blank"><img src="https://cdn.myanimelist.net/images/manga/1/302138.jpg" alt="Tomodachi Game"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/47194/Summer_Time_Render" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1120/120796.jpg" alt="Summer Time Render"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1522/128039.jpg" alt="Re:Zero kara Hajimeru Isekai Seikatsu"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/6746/Durarara" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/10/71772.webp" alt="Durarara!!"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/23283/Zankyou_no_Terror" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1417/117422.webp" alt="Zankyou no Terror"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/52019/Natsu_e_no_Tunnel_Sayonara_no_Deguchi" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1462/125397.webp" alt="The Tunnel to Summer, the Exit of Goodbye"></a></div>
+
+      </div>
+    </section>
+
+    <!-- ROMANCE -->
+  <section class="category" id="romance">
+    <h2>Romance</h2>
+    <div class="anime-row">
+      <div class="anime-card"><a href="https://myanimelist.net/anime/32281/Kimi_no_Na_wa" target="_blank"><img src="https://i.pinimg.com/1200x/5f/aa/d4/5faad42ad125141220829e9111dcef6a.jpg" alt="Kimi no Na wa"></a></div>
+      <div class="anime-card"><a href="https://myanimelist.net/anime/28851/Koe_no_Katachi" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1122/96435.jpg" alt="Koe no Katachi"></a></div>
+      <div class="anime-card"><a href="https://myanimelist.net/anime/33352/Violet_Evergarden" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1035/145305.jpg" alt="Violet Evergarden"></a></div>
+      <div class="anime-card"><a href="https://myanimelist.net/anime/37999/Kaguya-sama_wa_Kokurasetai__Tensai-tachi_no_Renai_Zunousen" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1295/106551.jpg" alt="Kaguya-sama"></a></div>
+      <div class="anime-card"><a href="https://myanimelist.net/anime/42897/Horimiya" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1695/111486.jpg" alt="Horimiya"></a></div>
+      <div class="anime-card"><a href="https://myanimelist.net/anime/14813/Yahari_Ore_no_Seishun_Love_Comedy_wa_Machigatteiru" target="_blank"><img src="https://cdn.myanimelist.net/images/manga/1/122461.jpg" alt="Oregairu"></a></div>
+      <div class="anime-card"><a href="https://myanimelist.net/anime/30015/ReLIFE" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/3/82149.jpg" alt="ReLife"></a></div>
+      <div class="anime-card"><a href="https://myanimelist.net/anime/34822/Tsuki_ga_Kirei" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/2/85592.jpg" alt="Tsuki ga Kirei"></a></div>
+      <div class="anime-card"><a href="https://myanimelist.net/anime/52034/Natsu_e_no_Tunnel_Sayonara_no_Deguchi" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1924/123297.jpg" alt="The Tunnel to Summer, the Exit of Goodbye"></a></div>
+      <div class="anime-card"><a href="https://myanimelist.net/anime/40540/Nakitai_Watashi_wa_Neko_wo_Kaburu" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1045/106389.jpg" alt="A Whisker Away"></a></div>
+      <div class="anime-card"><a href="https://myanimelist.net/anime/41389/Tonikaku_Kawaii" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1613/108722.jpg" alt="Tonikaku Kawaii"></a></div>
+      <div class="anime-card"><a href="https://myanimelist.net/anime/36098/Kimi_no_Suizou_wo_Tabetai" target="_blank"><img src="https://cdn.myanimelist.net/images/manga/2/191611.jpg" alt="Kimi no Suizou wo Tabetai"></a></div>
+      <div class="anime-card"><a href="https://myanimelist.net/anime/16662/Kaze_Tachinu" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/8/52353.jpg" alt="Kaze Tachinu"></a></div>
+      <div class="anime-card"><a href="https://myanimelist.net/anime/10408/Hotarubi_no_Mori_e" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1599/112267.jpg" alt="Hotarubi no Mori e"></a></div>
+      <div class="anime-card"><a href="https://myanimelist.net/anime/37450/Seishun_Buta_Yarou_wa_Bunny_Girl_Senpai_no_Yume_wo_Minai" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1301/93586.jpg" alt="Seishun Buta Yarou"></a></div>
+      <div class="anime-card"><a href="" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1669/122434.jpg" alt="Tamako mart"></a></div>
+      <div class="anime-card"><a href="" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1826/147276.jpg" alt="charlotte"></a></div>
+      <div class="anime-card"><a href="" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/5/83937.jpg" alt="kuzu no honkai"></a></div>
+    </div>
+  </section>
+
+<!-- SUPERNATURAL -->
+<section class="category" id="supernatural">
+  <h2>Supernatural</h2>
+  <div class="anime-row">
+    <div class="anime-card"><a href="https://myanimelist.net/anime/20507/Noragami" target="_blank"><img src="https://i.pinimg.com/736x/1f/16/73/1f16733eeb0f239c9f14465597a013d4.jpg" alt="Noragami"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/18153/Kyoukai_no_Kanata" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/3/85468.jpg" alt="Kyoukai no Kanata"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/9989/Ano_Hi_Mita_Hana_no_Namae_wo_Bokutachi_wa_Mada_Shiranai" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/5/79697.jpg" alt="Anohana"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/32182/Mob_Psycho_100" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/8/80356.jpg" alt="Mob Psycho 100"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/52830/Dan_Da_Dan" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1584/143719.jpg" alt="DanDaDan"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/269/Bleach" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1908/135431.jpg" alt="Bleach"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/44511/Chainsaw_Man" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1806/126216.jpg" alt="Chainsaw Man"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/52034/Dark_Gathering" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1346/138731.jpg" alt="Dark Gathering"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/24405/World_Trigger" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1598/110462.jpg" alt="World Trigger"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/6746/Durarara" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/10/71772.jpg" alt="Durarara"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/33049/Fate_stay_night__Heavens_Feel_I__Presage_Flower" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1142/112957.jpg" alt="Fate/stay night: Heaven's Feel"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/37349/Fate_Grand_Order__Zettai_Majuu_Sensen_Babylonia" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1194/103420.jpg" alt="Fate/Grand Order: Babylonia"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/11887/Kokoro_Connect" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/2/39665.jpg" alt="Kokoro Connect"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/28999/Charlotte" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1826/147276.jpg" alt="Charlotte"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/50675/Summer_Ghost" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1651/117943.jpg" alt="Summer Ghost"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/47194/Summer_Time_Render" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1120/120796.jpg" alt="Summer Time Render"></a></div>
+  </div>
+</section>
+
+
+<!-- PSYCHOLOGICAL -->
+<section class="category" id="psychological">
+  <h2>Psychological</h2>
+  <div class="anime-row">
+    <div class="anime-card"><a href="https://myanimelist.net/anime/35507/Youkoso_Jitsuryoku_Shijou_Shugi_no_Kyoushitsu_e" target="_blank"><img src="https://i.pinimg.com/736x/68/92/d5/6892d563a80499a74428b4e2326601b6.jpg" alt="Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/1575/Code_Geass__Hangyaku_no_Lelouch" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1032/135088.jpg" alt="Code Geass: Hangyaku no Lelouch"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/19815/No_Game_No_Life" target="_blank"><img src="https://i.pinimg.com/736x/36/39/f9/3639f99e1565b8c3ae434434e0a1e45b.jpg" alt="No Game No Life"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/34933/Tomodachi_Game" target="_blank"><img src="https://cdn.myanimelist.net/images/manga/1/302138.jpg" alt="Tomodachi Game"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/48569/86_Part_1" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1987/117507.jpg" alt="86"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/47161/Battle_in_5_Seconds_After_Meeting" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1145/115565.jpg" alt="Battle Game in 5 Second"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/36903/Darwins_Game" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1016/107222.jpg" alt="Darwin's Game"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/manga/148297/Takopii_no_Genzai" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1182/149879.jpg" alt="Takopii no Genzai"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/934/Higurashi_no_Naku_Koro_ni" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/12/19634.jpg" alt="Higurashi"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/10620/Mirai_Nikki" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/10/22971.jpg" alt="Mirai Nikki"></a></div>
+  </div>
+</section>
+  </main>
+
+//search Bar
+<section id="search-results" class="anime-container" style="display:none;">
+  <h2>Hasil Pencarian</h2>
+  <div class="anime-row"></div>
+</section>
+  <footer>
+    <p>Made with ❤️ by Ardii | Horee.</p>
+  </footer>
+  <!-- External Scripts -->
+<script src="particles.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

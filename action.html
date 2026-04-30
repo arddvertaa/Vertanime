@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Action Anime | Vertanime</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="icon" href="Desain tanpa judul.png">
+</head>
+<body>
+  
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">
+    <img src="https://i.pinimg.com/736x/de/5d/3d/de5d3d0d63be4b6f1c292a4a1737d977.jpg" alt="Vertanime Logo" class="logo-img">
+    Vertanime
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="genre.html">Genre</a></li>
+    <li><a href="about.html">About</a></li>
+    <li>
+  <a href="favorites.html" class="nav-fav" title="Favorites">
+    <i class="fa-solid fa-heart"></i>
+    <span class="count" id="fav-count">0</span>
+  </a>
+</li>
+    <li><a href="login.html" class="logout-btn">Logout</a></li>
+  </ul>
+</nav>
+
+  <!-- HERO -->
+  <section class="hero genre-hero">
+    <div class="hero-overlay">
+      <h1>Action Anime</h1>
+      <p>Anime penuh pertarungan, kekuatan, dan adrenalin!</p>
+    </div>
+  </section>
+
+  <!-- ACTION ANIME LIST -->
+  <main class="anime-container">
+    <section class="category">
+      <h2>Top 15 Action Anime</h2>
+      <div class="anime-row">
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Attack+on+Titan" target="_blank"><img src="https://i.pinimg.com/736x/67/b6/90/67b690140f09b858dd942c7a35e434e2.jpg" alt="Attack on Titan"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Demon+Slayer" target="_blank"><img src="https://i.pinimg.com/736x/39/9b/83/399b83aa72375e3e8aad65b57656f646.jpg" alt="Demon Slayer"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Jujutsu+Kaisen" target="_blank"><img src="https://i.pinimg.com/736x/49/8a/e6/498ae6d50e982ce113b27cc93c90e846.jpg" alt="Jujutsu Kaisen"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=One+Punch+Man" target="_blank"><img src="https://i.pinimg.com/736x/95/27/e8/9527e8de69096d82420b1dfbd6e79921.jpg" alt="One Punch Man"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/22297/Fate_stay_night__Unlimited_Blade_Works" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/12/67333.jpg" alt="Fate/stay night: Unlimited Blade Works"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Fullmetal+Alchemist+Brotherhood" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/2/88336.jpg" alt="Black Clover"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/1575/Code_Geass__Hangyaku_no_Lelouch" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1032/135088.jpg" alt="Code Geass"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Mob+Psycho+100" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/8/80356.jpg" alt="Mob Psycho 100"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Chainsaw+Man" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1806/126216.jpg" alt="Chainsaw Man"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Hunter+x+Hunter" target="_blank"><img src="https://i.pinimg.com/736x/21/46/f8/2146f8f2fd8c917e00561e5ce1ce235c.jpg" alt="Hunter x Hunter"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Naruto" target="_blank"><img src="https://i.pinimg.com/736x/23/47/13/23471386b3e0007b62b945434bf34f64.jpg" alt="Naruto"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=One+Piece" target="_blank"><img src="https://i.pinimg.com/736x/11/9a/ad/119aad3c7d98b9bf795ee7b2eb753791.jpg" alt="One Piece"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Gintama" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/10/73274.jpg" alt="Gintama"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Bleach" target="_blank"><img src="https://i.pinimg.com/1200x/0f/ef/d4/0fefd4037ba098b63d10bd7ad88a5447.jpg" alt="Bleach"></a></div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- SCRIPT TAMBAH NAMA OTOMATIS -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      document.querySelectorAll(".anime-card").forEach(card => {
+        const img = card.querySelector("img");
+        if (img && img.alt) {
+          const caption = document.createElement("p");
+          caption.className = "anime-title";
+          caption.textContent = img.alt;
+          card.appendChild(caption);
+        }
+      });
+    });
+  </script>
+<script src="favorite.js"></script>
+
+</body>
+
+<footer>
+  <p>Made with ❤️ by Ardii | All images belong to their respective owners.</p>
+</footer>
+</html>

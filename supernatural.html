@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Supernatural Anime | Vertanime</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="icon" href="Desain tanpa judul.png">
+</head>
+<body>
+  
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">
+    <img src="https://i.pinimg.com/736x/de/5d/3d/de5d3d0d63be4b6f1c292a4a1737d977.jpg" alt="Vertanime Logo" class="logo-img">
+    Vertanime
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="genre.html">Genre</a></li>
+    <li><a href="about.html">About</a></li>
+    <li>
+  <a href="favorites.html" class="nav-fav" title="Favorites">
+    <i class="fa-solid fa-heart"></i>
+    <span class="count" id="fav-count">0</span>
+  </a>
+</li>
+    <li><a href="login.html" class="logout-btn">Logout</a></li>
+  </ul>
+</nav>
+
+  <!-- HERO -->
+  <section class="hero genre-hero">
+    <div class="hero-overlay">
+      <h1>Supernatural Anime</h1>
+      <p>Kisah tentang kekuatan tak terlihat dan misteri yang mengguncang dunia manusia.</p>
+    </div>
+  </section>
+
+  <!-- Supernatural ANIME LIST -->
+<section class="category" id="supernatural">
+  <h2>Supernatural</h2>
+  <div class="anime-row">
+    <div class="anime-card"><a href="https://myanimelist.net/anime/20507/Noragami" target="_blank"><img src="https://i.pinimg.com/736x/1f/16/73/1f16733eeb0f239c9f14465597a013d4.jpg" alt="Noragami"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/18153/Kyoukai_no_Kanata" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/3/85468.jpg" alt="Kyoukai no Kanata"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/9989/Ano_Hi_Mita_Hana_no_Namae_wo_Bokutachi_wa_Mada_Shiranai" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/5/79697.jpg" alt="Anohana"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/32182/Mob_Psycho_100" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/8/80356.jpg" alt="Mob Psycho 100"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/52830/Dan_Da_Dan" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1584/143719.jpg" alt="DanDaDan"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/269/Bleach" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1908/135431.jpg" alt="Bleach"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/44511/Chainsaw_Man" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1806/126216.jpg" alt="Chainsaw Man"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/52034/Dark_Gathering" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1346/138731.jpg" alt="Dark Gathering"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/24405/World_Trigger" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1598/110462.jpg" alt="World Trigger"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/6746/Durarara" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/10/71772.jpg" alt="Durarara"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/33049/Fate_stay_night__Heavens_Feel_I__Presage_Flower" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1142/112957.jpg" alt="Fate/stay night: Heaven's Feel"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/37349/Fate_Grand_Order__Zettai_Majuu_Sensen_Babylonia" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1194/103420.jpg" alt="Fate/Grand Order: Babylonia"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/11887/Kokoro_Connect" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/2/39665.jpg" alt="Kokoro Connect"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/28999/Charlotte" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1826/147276.jpg" alt="Charlotte"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/50675/Summer_Ghost" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1651/117943.jpg" alt="Summer Ghost"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/47194/Summer_Time_Render" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1120/120796.jpg" alt="Summer Time Render"></a></div>
+  </div>
+</section>
+  </main>
+
+  <!-- SCRIPT TAMBAH NAMA OTOMATIS -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      document.querySelectorAll(".anime-card").forEach(card => {
+        const img = card.querySelector("img");
+        if (img && img.alt) {
+          const caption = document.createElement("p");
+          caption.className = "anime-title";
+          caption.textContent = img.alt;
+          card.appendChild(caption);
+        }
+      });
+    });
+  </script>
+<script src="favorite.js"></script>
+</body>
+
+<footer>
+  <p>Made with ❤️ by Ardii | All images belong to their respective owners.</p>
+</footer>
+</html>

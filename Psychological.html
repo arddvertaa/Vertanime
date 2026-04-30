@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Supernatural Anime | Vertanime</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="icon" href="Desain tanpa judul.png">
+</head>
+<body>
+  
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">
+    <img src="https://i.pinimg.com/736x/de/5d/3d/de5d3d0d63be4b6f1c292a4a1737d977.jpg" alt="Vertanime Logo" class="logo-img">
+    Vertanime
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="genre.html">Genre</a></li>
+    <li><a href="about.html">About</a></li>
+    <<li>
+  <a href="favorites.html" class="nav-fav" title="Favorites">
+    <i class="fa-solid fa-heart"></i>
+    <span class="count" id="fav-count">0</span>
+  </a>
+</li>
+    <li><a href="login.html" class="logout-btn">Logout</a></li>
+  </ul>
+</nav>
+
+  <!-- HERO -->
+  <section class="hero genre-hero">
+    <div class="hero-overlay">
+      <h1>Psychological Anime</h1>
+      <p>Kisah yang menelusuri sisi gelap dan rumitnya pikiran manusia.</p>
+    </div>
+  </section>
+
+  <!-- Supernatural ANIME LIST -->
+<section class="category" id="psychological">
+  <h2>Psychological</h2>
+  <div class="anime-row">
+    <div class="anime-card"><a href="https://myanimelist.net/anime/35507/Youkoso_Jitsuryoku_Shijou_Shugi_no_Kyoushitsu_e" target="_blank"><img src="https://i.pinimg.com/736x/68/92/d5/6892d563a80499a74428b4e2326601b6.jpg" alt="Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/1575/Code_Geass__Hangyaku_no_Lelouch" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1032/135088.jpg" alt="Code Geass: Hangyaku no Lelouch"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/19815/No_Game_No_Life" target="_blank"><img src="https://i.pinimg.com/736x/36/39/f9/3639f99e1565b8c3ae434434e0a1e45b.jpg" alt="No Game No Life"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/34933/Tomodachi_Game" target="_blank"><img src="https://cdn.myanimelist.net/images/manga/1/302138.jpg" alt="Tomodachi Game"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/48569/86_Part_1" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1987/117507.jpg" alt="86"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/47161/Battle_in_5_Seconds_After_Meeting" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1145/115565.jpg" alt="Battle Game in 5 Second"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/36903/Darwins_Game" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1016/107222.jpg" alt="Darwin's Game"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/manga/148297/Takopii_no_Genzai" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1182/149879.jpg" alt="Takopii no Genzai"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/934/Higurashi_no_Naku_Koro_ni" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/12/19634.jpg" alt="Higurashi"></a></div>
+    <div class="anime-card"><a href="https://myanimelist.net/anime/10620/Mirai_Nikki" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/10/22971.jpg" alt="Mirai Nikki"></a></div>
+  </div>
+</section>
+  </main>
+
+  <!-- SCRIPT TAMBAH NAMA OTOMATIS -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      document.querySelectorAll(".anime-card").forEach(card => {
+        const img = card.querySelector("img");
+        if (img && img.alt) {
+          const caption = document.createElement("p");
+          caption.className = "anime-title";
+          caption.textContent = img.alt;
+          card.appendChild(caption);
+        }
+      });
+    });
+  </script>
+<script src="favorite.js"></script>
+
+</body>
+
+<footer>
+  <p>Made with ❤️ by Ardii | All images belong to their respective owners.</p>
+</footer>
+</html>

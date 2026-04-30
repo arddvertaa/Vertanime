@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comedy Anime | Vertanime</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="icon" href="Desain tanpa judul.png">
+</head>
+<body>
+  
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">
+    <img src="https://i.pinimg.com/736x/de/5d/3d/de5d3d0d63be4b6f1c292a4a1737d977.jpg" alt="Vertanime Logo" class="logo-img">
+    Vertanime
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="genre.html">Genre</a></li>
+    <li><a href="about.html">About</a></li>
+    <li>
+  <a href="favorites.html" class="nav-fav" title="Favorites">
+    <i class="fa-solid fa-heart"></i>
+    <span class="count" id="fav-count">0</span>
+  </a>
+</li>
+    <li><a href="login.html" class="logout-btn">Logout</a></li>
+  </ul>
+</nav>
+
+  <!-- HERO -->
+  <section class="hero genre-hero">
+    <div class="hero-overlay">
+      <h1>Comedy Anime</h1>
+      <p>Tertawalah bersama anime penuh humor dan keseruan!</p>
+    </div>
+  </section>
+
+  <!-- COMEDY ANIME LIST -->
+  <main class="anime-container">
+    <section class="category">
+      <h2>Top 15 Comedy Anime</h2>
+      <div class="anime-row">
+
+ <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Kaguya-sama" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1295/106551.jpg" alt="Kaguya-sama"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Nichijou" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/3/75617.jpg" alt="Nichijou"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/24833/Ansatsu_Kyoushitsu" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/5/75639.jpg" alt="Ansatsu Kyoushiysu"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=The+Devil+is+a+Part-Timer" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/3/50177.jpg" alt="The Devil is a Part-Timer"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Grand+Blue" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1302/94882.jpg" alt="Grand Blue"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/9969/Gintama" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/4/50361.jpg" alt="Gintama"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/42897/Horimiya" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1695/111486.jpg" alt="Horimiya"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/47917/Bocchi_the_Rock" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1448/127956.jpg" alt="Bocchi The Rock!"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/50265/Spy_x_Family?q=spy&cat=anime" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1441/122795.jpg" alt="Spy x Family"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/30831/Kono_Subarashii_Sekai_ni_Shukufuku_wo?q=konosu&cat=anime" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1895/142748.jpg" alt="Konosuba"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/20583/Haikyuu?q=haik&cat=anime" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/7/76014.jpg" alt="Haikyuu!"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/22789/Barakamon" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1426/111248.jpg" alt="Barakamon"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/32648/Handa-kun" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/4/80752.jpg" alt="Handa-Kun"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/33255/Saiki_Kusuo_no_%CE%A8-nan?q=saiki&cat=anime" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1973/142750.jpg" alt="Saiki K"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/36296/Hinamatsuri?q=hinamatsu&cat=anime" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1580/93526.jpg" alt="Hinamatsuri"></a></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SCRIPT TAMBAH NAMA OTOMATIS -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      document.querySelectorAll(".anime-card").forEach(card => {
+        const img = card.querySelector("img");
+        if (img && img.alt) {
+          const caption = document.createElement("p");
+          caption.className = "anime-title";
+          caption.textContent = img.alt;
+          card.appendChild(caption);
+        }
+      });
+    });
+  </script>
+<script src="favorite.js"></script>
+
+</body>
+
+<footer>
+  <p>Made with ❤️ by Ardii | All images belong to their respective owners.</p>
+</footer>
+</html>

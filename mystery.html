@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mystery Anime | Vertanime</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="icon" href="Desain tanpa judul.png">
+</head>
+<body>
+  
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">
+    <img src="https://i.pinimg.com/736x/de/5d/3d/de5d3d0d63be4b6f1c292a4a1737d977.jpg" alt="Vertanime Logo" class="logo-img">
+    Vertanime
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="genre.html">Genre</a></li>
+    <li><a href="about.html">About</a></li>
+    <li>
+  <a href="favorites.html" class="nav-fav" title="Favorites">
+    <i class="fa-solid fa-heart"></i>
+    <span class="count" id="fav-count">0</span>
+  </a>
+</li>
+    <li><a href="login.html" class="logout-btn">Logout</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero genre-hero">
+  <div class="hero-overlay">
+    <h1>Mystery Anime</h1>
+    <p>Temukan rahasia tersembunyi, teka-teki, dan kisah penuh intrik dari dunia anime misterius!</p>
+  </div>
+</section>
+
+<!-- MYSTERY ANIME LIST -->
+<main class="anime-container">
+  <section class="category">
+    <h2>Top Mystery Anime</h2>
+    <div class="anime-row">
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=ERASED" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/10/77957.jpg" alt="ERASED"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Another" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/4/75509.jpg" alt="Another"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/1535/Death_Note" target="_blank"><img src="https://i.pinimg.com/736x/fd/21/0f/fd210f0364325019c8fa6e3e6df654a2.jpg" alt="Death Note"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Psycho-Pass" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1314/142015.webp" alt="Psycho-Pass"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/search/all?q=Monster" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/10/18793.jpg" alt="Monster"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/54492/Kusuriya_no_Hitorigoto" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1708/138033.jpg" alt="Kusuriya no Hitorigoto"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/14075/Zetsuen_no_Tempest" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/7/42453.jpg" alt="Zetsuen no Tempest"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/23755/Rokka_no_Yuusha" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/9/74374.jpg" alt="Rokka no Yuusha"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/235/Detective_Conan" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/7/75199.webp" alt="Detective Conan"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/50260/Tomodachi_Game" target="_blank"><img src="https://cdn.myanimelist.net/images/manga/1/302138.jpg" alt="Tomodachi Game"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/47194/Summer_Time_Render" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1120/120796.jpg" alt="Summer Time Render"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1522/128039.jpg" alt="Re:Zero kara Hajimeru Isekai Seikatsu"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/6746/Durarara" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/10/71772.webp" alt="Durarara!!"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/23283/Zankyou_no_Terror" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1417/117422.webp" alt="Zankyou no Terror"></a></div>
+        <div class="anime-card"><a href="https://myanimelist.net/anime/52019/Natsu_e_no_Tunnel_Sayonara_no_Deguchi" target="_blank"><img src="https://cdn.myanimelist.net/images/anime/1462/125397.webp" alt="The Tunnel to Summer, the Exit of Goodbye"></a></div>
+    </div>
+  </section>
+</main>
+
+<!-- SCRIPT TAMBAH NAMA OTOMATIS -->
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    document.querySelectorAll(".anime-card").forEach(card => {
+      const img = card.querySelector("img");
+      if (img && img.alt) {
+        const caption = document.createElement("p");
+        caption.className = "anime-title";
+        caption.textContent = img.alt;
+        card.appendChild(caption);
+      }
+    });
+  });
+</script>
+<script src="favorite.js"></script>
+
+</body>
+
+<footer>
+  <p>Made with ❤️ by Ardii | All images belong to their respective owners.</p>
+</footer>
+</html>
